@@ -1,0 +1,36 @@
+BlexMono Uiua Nerd Font
+=======================
+
+The font files in fonts/mono/ and fonts/nerd-font/ are a modified version of
+IBM Plex Mono and are licensed under the SIL Open Font License, Version 1.1.
+See licenses/LICENSE-IBM-Plex-OFL.txt.
+
+  Copyright © 2017 IBM Corp. with Reserved Font Name "Plex".
+  "Plex" is a Reserved Font Name; this derivative does not use it.
+  IBM Plex® is a trademark of IBM Corp., registered in many jurisdictions worldwide.
+
+Components incorporated into the fonts
+--------------------------------------
+
+* IBM Plex Mono: SIL OFL 1.1, Copyright © 2017 IBM Corp.
+  -> licenses/LICENSE-IBM-Plex-OFL.txt
+
+* Nerd Fonts (BlexMono Nerd Font 3.5.1), https://www.nerdfonts.com.
+  Patched fonts keep the base font's license (OFL 1.1); the bundled icon sets
+  carry their own permissive licenses, as listed by the Nerd Fonts project.
+
+* Uiua386 (source of the Uiua / APL / math glyphs), Copyright 2023 Giftpflanze,
+  distributed in the Uiua repository (https://github.com/uiua-lang/uiua) under the
+  MIT License, Copyright (c) 2023 Kaikalii.
+  -> licenses/LICENSE-Uiua386-MIT.txt
+
+* APL386 by Adám Brudzewsky (the basis of Uiua386), released into the public
+  domain under the Unlicense.
+  -> licenses/LICENSE-APL386-Unlicense.txt
+
+Other files
+-----------
+
+* index.html (the demo page) may be used under the SIL OFL 1.1 or the MIT License, at your
+  option. The Uiua primitive names and descriptions it contains come from the
+  Uiua repository (MIT, see licenses/LICENSE-Uiua386-MIT.txt).

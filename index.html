@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlexMono Uiua Specimen</title>
+<style>
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-Thin.ttf") format("truetype"); font-weight: 100; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-ExtraLight.ttf") format("truetype"); font-weight: 200; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-Text.ttf") format("truetype"); font-weight: 450; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-ThinItalic.ttf") format("truetype"); font-weight: 100; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-ExtraLightItalic.ttf") format("truetype"); font-weight: 200; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-LightItalic.ttf") format("truetype"); font-weight: 300; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-TextItalic.ttf") format("truetype"); font-weight: 450; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-MediumItalic.ttf") format("truetype"); font-weight: 500; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-SemiBoldItalic.ttf") format("truetype"); font-weight: 600; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiuaMono"; src: url("fonts/mono/BlexMonoUiuaNerdFontMono-BoldItalic.ttf") format("truetype"); font-weight: 700; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-Thin.ttf") format("truetype"); font-weight: 100; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-ExtraLight.ttf") format("truetype"); font-weight: 200; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-Text.ttf") format("truetype"); font-weight: 450; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-ThinItalic.ttf") format("truetype"); font-weight: 100; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-ExtraLightItalic.ttf") format("truetype"); font-weight: 200; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-LightItalic.ttf") format("truetype"); font-weight: 300; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-TextItalic.ttf") format("truetype"); font-weight: 450; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-MediumItalic.ttf") format("truetype"); font-weight: 500; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-SemiBoldItalic.ttf") format("truetype"); font-weight: 600; font-style: italic; font-display: block; }
+@font-face { font-family: "BUiua"; src: url("fonts/nerd-font/BlexMonoUiuaNerdFont-BoldItalic.ttf") format("truetype"); font-weight: 700; font-style: italic; font-display: block; }
+:root {
+  --bg: #f6f5f1; --panel: #ffffff; --ink: #1d1c1a; --muted: #6b6862; --line: #e2dfd8;
+  --accent: #b5338a; --accent-2: #2e7d6b; --mod1: #d4a017; --mod2: #2f6fb5; --fn: #c0392b; --noad: #2e7d6b; --mon: #7d4fb5; --dya: #2f6fb5; --stack: #6b6862; --const: #c26a1c;
+  --ok: #2e7d32; --bad: #c62828;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15151a; --panel: #1e1e25; --ink: #ecebe6; --muted: #9a978f; --line: #2f2f38;
+    --accent: #f07ac8; --accent-2: #6fd3b8; --mod1: #f0c74a; --mod2: #78aef0; --fn: #ff8a7a; --noad: #6fd3b8; --mon: #c3a0f5; --dya: #78aef0; --stack: #9a978f; --const: #f0a35a;
+    --ok: #81c784; --bad: #ef9a9a;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15151a; --panel: #1e1e25; --ink: #ecebe6; --muted: #9a978f; --line: #2f2f38;
+  --accent: #f07ac8; --accent-2: #6fd3b8; --mod1: #f0c74a; --mod2: #78aef0; --fn: #ff8a7a; --noad: #6fd3b8; --mon: #c3a0f5; --dya: #78aef0; --stack: #9a978f; --const: #f0a35a;
+  --ok: #81c784; --bad: #ef9a9a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  font-family: "BUiua", ui-monospace, monospace; font-weight: var(--w, 400); font-style: var(--st, normal); }
+.f { font-family: var(--fam, "BUiua"), monospace; }
+header { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+.bar { max-width: 1180px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.bar h1 { font-size: 18px; margin: 0 auto 0 0; font-weight: 600; letter-spacing: .01em; }
+.bar h1 span { color: var(--accent); }
+label.ctl { font-size: 12px; color: var(--muted); display: flex; gap: 6px; align-items: center; }
+select, input[type=range], button { font: inherit; font-size: 13px; color: var(--ink); background: var(--panel);
+  border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; }
+button { cursor: pointer; }
+main { max-width: 1180px; margin: 0 auto; padding: 8px 16px 64px; }
+section { margin-top: 36px; }
+h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); font-weight: 500;
+  border-bottom: 1px solid var(--line); padding-bottom: 6px; margin: 0 0 14px; }
+h2 b { color: var(--ink); font-weight: 600; }
+.hero { font-size: clamp(40px, 9vw, 96px); line-height: 1.15; margin: 28px 0 6px; word-break: break-all; }
+.sub { color: var(--muted); font-size: 14px; max-width: 75ch; line-height: 1.6; }
+.code { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px;
+  font-size: var(--sz, 22px); line-height: 1.55; white-space: pre-wrap; overflow-x: auto; outline: none; }
+.code .c { color: var(--muted); font-style: italic; }
+.g-mod1 { color: var(--mod1); } .g-mod2 { color: var(--mod2); } .g-mon { color: var(--mon); } .g-dya { color: var(--dya); }
+.g-noad { color: var(--noad); } .g-stack { color: var(--stack); } .g-const { color: var(--const); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+.cell { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 6px 8px; text-align: center; position: relative; }
+.cell .gl { font-size: 44px; line-height: 1.2; height: 56px; }
+.cell .nm { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cell .cp { font-size: 10px; color: var(--muted); opacity: .7; }
+.cell .chk { position: absolute; top: 5px; right: 7px; font-size: 11px; }
+.cell.fail { border-color: var(--bad); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+.legend i { font-style: normal; font-size: 16px; }
+.water div { white-space: nowrap; overflow-x: auto; font-size: 26px; line-height: 1.5; }
+.water span.l { display: inline-block; width: 150px; font-size: 12px; color: var(--muted); font-family: "BUiua"; font-style: normal; font-weight: 400; }
+.status { display: inline-block; padding: 3px 10px; border-radius: 99px; font-size: 13px; border: 1px solid var(--line); background: var(--panel); }
+.status.ok { color: var(--ok); border-color: var(--ok); } .status.bad { color: var(--bad); border-color: var(--bad); }
+textarea { width: 100%; min-height: 90px; resize: vertical; }
+footer { color: var(--muted); font-size: 12px; margin-top: 48px; line-height: 1.6; }
+@media (max-width: 640px) { </style>
+</head>
+<body>
+<header><div class="bar">
+  <h1>BlexMono <span>Uiua</span> Nerd Font</h1>
+  <label class="ctl">variant
+    <select id="variant"><option value="BUiuaMono">Nerd Font Mono</option><option value="BUiua">Nerd Font</option></select></label>
+  <label class="ctl">style <select id="style"></select></label>
+  <label class="ctl">size <input id="size" type="range" min="12" max="48" value="22"></label>
+  <button id="theme" title="Toggle theme">◐</button>
+</div></header>
+
+<main>
+  <div class="hero f">⊜□⊸≠@ ⍥⟜⊂ ⍜⊙⋅∘ ⊞⍉⍣</div>
+  <p class="sub">IBM Plex Mono (via BlexMono Nerd Font 3.5.1) extended with the full Uiua glyph set from Uiua386.
+    The glyphs have been rescaled to Plex's operator size and math axis, re-weighted to match every Plex weight from Thin to Bold,
+    and slanted 9° for italics. Plex's own ASCII and symbols, plus all Nerd Font icons, are unchanged.
+    <span id="summary" class="status">checking…</span></p>
+
+  <section>
+    <h2><b>Uiua code</b> · editable</h2>
+    <div class="code f" id="code" contenteditable="true" spellcheck="false"></div>
+  </section>
+
+  <section>
+    <h2><b>All 120 primitives</b> · ✓ = rendered by this font (width is exactly 0.6em, no fallback)</h2>
+    <div class="legend">
+      <span><i class="g-stack">●</i> stack</span><span><i class="g-noad">●</i> noadic</span><span><i class="g-mon">●</i> monadic fn</span>
+      <span><i class="g-dya">●</i> dyadic fn</span><span><i class="g-mod1">●</i> monadic modifier</span><span><i class="g-mod2">●</i> dyadic modifier</span>
+    </div>
+    <div class="grid f" id="grid"></div>
+  </section>
+
+
+
+  <section>
+    <h2><b>Weights</b> · all 16 styles</h2>
+    <div class="water" id="water"></div>
+  </section>
+
+  <section>
+    <h2><b>APL, math &amp; extras</b> · also added from Uiua386</h2>
+    <div class="code f" style="font-size:26px">APL   ⍴⍳⍺⍵⌽⊖⍋⍒⍎⍕⌹○⍟⌸⌺⍬⎕⍞⍝⌿⍀⍪⍷⍸⍨⍠⌷⍤⍥⊆⊇
+Math  ∀∃∅∇∈∉∋∏∑∓∘∙∝∠∧∨∩∪∫∮∴∵≅≈≡≢≪≫⊂⊃⊆⊇⊕⊖⊗⊘⊙⊢⊣⊤⊥⋄⋆⋯
+Arrow ←↑→↓↔↕↖↗↘↙↚↛↞↠↢↣↤↦↯↻↺⇄⇅⇌⇐⇒⇔⇡⇣⟜⊸⤙⤚⤸
+Shape ■□▢▣▤▥▦▧▨▩▪▫▬▭▮▯▲△▴▵▶▷▼▽◀◁◆◇◈◉○◌◍◎●◐◑◒◓◠◡◫◰◴◿⬚
+Greek αβγδεζηθικλμνξοπρστυφχψω ΑΒΓΔΘΛΞΠΣΦΨΩ
+Sets  ℂℕℝℤ 𝔹𝕍𝕎𝕏  sub ₀₁₂₃₄₅₆₇₈₉ₑ  sup ⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ</div>
+  </section>
+
+  <section>
+    <h2><b>Nerd Font icons</b> · still intact</h2>
+    <div class="code f" style="font-size:28px; letter-spacing:.15em" id="icons"></div>
+  </section>
+
+  <section>
+    <h2><b>Scratchpad</b></h2>
+    <textarea class="code f" spellcheck="false">Try anything: ⊂⊃⊙⋅∘◌ — compare with ASCII: Il1| O0o {}[]() =&gt; -&gt; != &lt;=</textarea>
+  </section>
+
+  <footer>
+    Fonts: <code>fonts/nerd-font/</code> and <code>fonts/mono/</code>.
+    IBM Plex © IBM Corp., SIL OFL 1.1. Nerd Fonts patches © Ryan L McIntyre. Uiua glyphs from Uiua386 © 2023 Giftpflanze, based on APL386 by Adám Brudzewsky.
+  </footer>
+</main>
+
+<script>
+const PRIMS = [{"name": "eta", "glyph": "η", "class": "Constant", "args": 0, "description": "The number of radians in a quarter circle"}, {"name": "infinity", "glyph": "∞", "class": "Constant", "args": 0, "description": "The biggest number"}, {"name": "pi", "glyph": "π", "class": "Constant", "args": 0, "description": "The ratio of a circle's circumference to its diameter"}, {"name": "tau", "glyph": "τ", "class": "Constant", "args": 0, "description": "The ratio of a circle's circumference to its radius"}, {"name": "absolute value", "glyph": "⌵", "class": "MonadicPervasive", "args": 1, "description": "Get the absolute value of a number"}, {"name": "ceiling", "glyph": "⌈", "class": "MonadicPervasive", "args": 1, "description": "Round to the nearest integer towards ∞"}, {"name": "exponential", "glyph": "ₑ", "class": "MonadicPervasive", "args": 1, "description": "Get the exponential of a number"}, {"name": "floor", "glyph": "⌊", "class": "MonadicPervasive", "args": 1, "description": "Round to the nearest integer towards ¯∞"}, {"name": "negate", "glyph": "¯", "class": "MonadicPervasive", "args": 1, "description": "Negate a number"}, {"name": "not", "glyph": "¬", "class": "MonadicPervasive", "args": 1, "description": "Logical not"}, {"name": "reciprocal", "glyph": "⨪", "class": "MonadicPervasive", "args": 1, "description": "Get the reciprocal of a number"}, {"name": "round", "glyph": "⁅", "class": "MonadicPervasive", "args": 1, "description": "Round to the nearest integer"}, {"name": "sign", "glyph": "±", "class": "MonadicPervasive", "args": 1, "description": "Numerical sign (1, ¯1, or 0)"}, {"name": "sine", "glyph": "∿", "class": "MonadicPervasive", "args": 1, "description": "Get the sine of a number"}, {"name": "sqrt", "glyph": "√", "class": "MonadicPervasive", "args": 1, "description": "Take the square root of a number"}, {"name": "add", "glyph": "+", "class": "DyadicPervasive", "args": 2, "description": "Add values"}, {"name": "atangent", "glyph": "∠", "class": "DyadicPervasive", "args": 2, "description": "Take the arctangent of two numbers"}, {"name": "complex", "glyph": "ℂ", "class": "DyadicPervasive", "args": 2, "description": "Make a complex number"}, {"name": "divide", "glyph": "÷", "class": "DyadicPervasive", "args": 2, "description": "Divide values"}, {"name": "equals", "glyph": "=", "class": "DyadicPervasive", "args": 2, "description": "Compare for equality"}, {"name": "greater or equal", "glyph": "≥", "class": "DyadicPervasive", "args": 2, "description": "Compare for greater than or equal"}, {"name": "greater than", "glyph": ">", "class": "DyadicPervasive", "args": 2, "description": "Compare for greater than"}, {"name": "less or equal", "glyph": "≤", "class": "DyadicPervasive", "args": 2, "description": "Compare for less than or equal"}, {"name": "less than", "glyph": "<", "class": "DyadicPervasive", "args": 2, "description": "Compare for less than"}, {"name": "maximum", "glyph": "↥", "class": "DyadicPervasive", "args": 2, "description": "Take the maximum of two arrays"}, {"name": "minimum", "glyph": "↧", "class": "DyadicPervasive", "args": 2, "description": "Take the minimum of two arrays"}, {"name": "modulo", "glyph": "◿", "class": "DyadicPervasive", "args": 2, "description": "Modulo values"}, {"name": "multiply", "glyph": "×", "class": "DyadicPervasive", "args": 2, "description": "Multiply values"}, {"name": "not equals", "glyph": "≠", "class": "DyadicPervasive", "args": 2, "description": "Compare for inequality"}, {"name": "or", "glyph": "∨", "class": "DyadicPervasive", "args": 2, "description": "Logical OR and greatest common divisor"}, {"name": "power", "glyph": "ⁿ", "class": "DyadicPervasive", "args": 2, "description": "Raise a value to a power"}, {"name": "subtract", "glyph": "-", "class": "DyadicPervasive", "args": 2, "description": "Subtract values"}, {"name": "bits", "glyph": "⋯", "class": "MonadicArray", "args": 1, "description": "Encode an array as bits (LSB-first)"}, {"name": "box", "glyph": "□", "class": "MonadicArray", "args": 1, "description": "Turn an array into a box"}, {"name": "classify", "glyph": "⊛", "class": "MonadicArray", "args": 1, "description": "Assign a unique index to each unique row in an array"}, {"name": "deduplicate", "glyph": "◴", "class": "MonadicArray", "args": 1, "description": "Remove duplicate rows from an array"}, {"name": "deshape", "glyph": "♭", "class": "MonadicArray", "args": 1, "description": "Make an array 1-dimensional"}, {"name": "fall", "glyph": "⍖", "class": "MonadicArray", "args": 1, "description": "Get the indices into an array if it were sorted descending"}, {"name": "first", "glyph": "⊢", "class": "MonadicArray", "args": 1, "description": "Get the first row of an array"}, {"name": "fix", "glyph": "¤", "class": "MonadicArray", "args": 1, "description": "Add a length-1 axis to an array"}, {"name": "last", "glyph": "⊣", "class": "MonadicArray", "args": 1, "description": "Get the last row of an array"}, {"name": "length", "glyph": "⧻", "class": "MonadicArray", "args": 1, "description": "Get the number of rows in an array"}, {"name": "occurrences", "glyph": "⧆", "class": "MonadicArray", "args": 1, "description": "Mark each row of an array with its occurrence count"}, {"name": "range", "glyph": "⇡", "class": "MonadicArray", "args": 1, "description": "Make an array of all natural numbers less than a number"}, {"name": "reverse", "glyph": "⇌", "class": "MonadicArray", "args": 1, "description": "Reverse the rows of an array"}, {"name": "rise", "glyph": "⍏", "class": "MonadicArray", "args": 1, "description": "Get the indices into an array if it were sorted ascending"}, {"name": "shape", "glyph": "△", "class": "MonadicArray", "args": 1, "description": "Get the dimensions of an array"}, {"name": "sort", "glyph": "⍆", "class": "MonadicArray", "args": 1, "description": "Sort an array"}, {"name": "transpose", "glyph": "⍉", "class": "MonadicArray", "args": 1, "description": "Rotate the shape of an array"}, {"name": "unique", "glyph": "◰", "class": "MonadicArray", "args": 1, "description": "Get a mask of first occurrences of items in an array"}, {"name": "where", "glyph": "⊚", "class": "MonadicArray", "args": 1, "description": "Get indices where array values are not equal to zero"}, {"name": "base", "glyph": "⊥", "class": "DyadicArray", "args": 2, "description": "Get the base digits of a number"}, {"name": "couple", "glyph": "⊟", "class": "DyadicArray", "args": 2, "description": "Combine two arrays as rows of a new array"}, {"name": "drop", "glyph": "↘", "class": "DyadicArray", "args": 2, "description": "Drop the first n rows of an array"}, {"name": "find", "glyph": "⌕", "class": "DyadicArray", "args": 2, "description": "Find the occurrences of one array in another"}, {"name": "indexin", "glyph": "⋉", "class": "DyadicArray", "args": 2, "description": "Find the first index in an array of each row of another array"}, {"name": "join", "glyph": "⊂", "class": "DyadicArray", "args": 2, "description": "Append two arrays end-to-end"}, {"name": "keep", "glyph": "▽", "class": "DyadicArray", "args": 2, "description": "Discard or copy some rows of an array"}, {"name": "mask", "glyph": "⚇", "class": "DyadicArray", "args": 2, "description": "Mask the occurrences of one array in another"}, {"name": "match", "glyph": "≍", "class": "DyadicArray", "args": 2, "description": "Check if two arrays are exactly the same"}, {"name": "memberof", "glyph": "∊", "class": "DyadicArray", "args": 2, "description": "Check if each row of one array exists in another"}, {"name": "orient", "glyph": "⤸", "class": "DyadicArray", "args": 2, "description": "Change the order of the axes of an array"}, {"name": "pick", "glyph": "⊡", "class": "DyadicArray", "args": 2, "description": "Index a row or elements from an array"}, {"name": "rerank", "glyph": "☇", "class": "DyadicArray", "args": 2, "description": "Change the rank of an array's rows"}, {"name": "reshape", "glyph": "↯", "class": "DyadicArray", "args": 2, "description": "Change the shape of an array"}, {"name": "rotate", "glyph": "↻", "class": "DyadicArray", "args": 2, "description": "Rotate the elements of an array by n"}, {"name": "select", "glyph": "⊏", "class": "DyadicArray", "args": 2, "description": "Select multiple rows from an array"}, {"name": "take", "glyph": "↙", "class": "DyadicArray", "args": 2, "description": "Take the first n rows of an array"}, {"name": "do", "glyph": "⍢", "class": "IteratingModifier", "modifier_args": 2, "description": "Repeat a function while a condition holds"}, {"name": "fold", "glyph": "∧", "class": "IteratingModifier", "modifier_args": 1, "description": "Apply a function to aggregate arrays"}, {"name": "reduce", "glyph": "/", "class": "IteratingModifier", "modifier_args": 1, "description": "Apply a reducing function to an array"}, {"name": "repeat", "glyph": "⍥", "class": "IteratingModifier", "modifier_args": 1, "description": "Repeat a function a number of times"}, {"name": "scan", "glyph": "\\", "class": "IteratingModifier", "args": 1, "modifier_args": 1, "description": "Reduce, but keep intermediate values"}, {"name": "anti", "glyph": "⌝", "class": "InversionModifier", "modifier_args": 1, "description": "Invert the behavior of a function, treating its first argument as a constant"}, {"name": "obverse", "glyph": "⌅", "class": "InversionModifier", "modifier_args": 1, "description": "Define the various inverses of a function"}, {"name": "un", "glyph": "°", "class": "InversionModifier", "modifier_args": 1, "description": "Invert the behavior of a function"}, {"name": "under", "glyph": "⍜", "class": "InversionModifier", "modifier_args": 2, "description": "Operate on a transformed array, then reverse the transformation"}, {"name": "content", "glyph": "◇", "class": "OtherModifier", "modifier_args": 1, "description": "Unbox the arguments to a function before calling it"}, {"name": "evert", "glyph": "⧋", "class": "OtherModifier", "modifier_args": 1, "description": "Call a function with its arguments' axes reversed"}, {"name": "fill", "glyph": "⬚", "class": "OtherModifier", "modifier_args": 2, "description": "Set the fill value for a function"}, {"name": "switch", "glyph": "⨬", "class": "OtherModifier", "modifier_args": 2, "description": "Call the function at the given index"}, {"name": "args", "glyph": "?", "class": "Debug", "args": 0, "description": "Debug print all arguments without consuming them"}, {"name": "assert", "glyph": "⍤", "class": "Misc", "args": 2, "description": "Throw an error if a condition is not met"}, {"name": "case", "glyph": "⍩", "class": "Misc", "modifier_args": 1, "description": "Call a pattern matching case"}, {"name": "pattern", "glyph": "⍡", "class": "Misc", "modifier_args": 2, "description": "Choose different cases based on pattern matching"}, {"name": "try", "glyph": "⍣", "class": "Misc", "modifier_args": 2, "description": "Call a function and catch errors"}, {"name": "validate", "glyph": "⊨", "class": "Misc", "args": 2, "description": "Validate a value's type and/or shape"}, {"name": "above", "glyph": "◠", "class": "Arguments", "modifier_args": 1, "description": "Keep all arguments to a function before the outputs"}, {"name": "backward", "glyph": "˜", "class": "Arguments", "modifier_args": 1, "description": "Call a function with its arguments swapped"}, {"name": "below", "glyph": "◡", "class": "Arguments", "modifier_args": 1, "description": "Keep all arguments to a function after the outputs"}, {"name": "both", "glyph": "∩", "class": "Arguments", "modifier_args": 1, "description": "Call a function on two sets of values"}, {"name": "bracket", "glyph": "⊓", "class": "Arguments", "modifier_args": 2, "description": "Call two functions on two distinct sets of values"}, {"name": "by", "glyph": "⊸", "class": "Arguments", "modifier_args": 1, "description": "Call a function but keep its last argument after its outputs"}, {"name": "derivative", "glyph": "∂", "class": "Algorithm", "modifier_args": 1, "description": "Calculate the derivative of a mathematical expression"}, {"name": "dip", "glyph": "⊙", "class": "Arguments", "modifier_args": 1, "description": "Skip the first argument and call a function on later arguments"}, {"name": "duplicate", "glyph": ".", "class": "Arguments", "args": 1, "description": "Duplicate the top value on the stack"}, {"name": "each", "glyph": "∵", "class": "MappingModifier", "modifier_args": 1, "description": "Apply a function to each element of an array or arrays"}, {"name": "flip", "glyph": ":", "class": "Arguments", "args": 2, "description": "Swap the top two values on the stack"}, {"name": "fork", "glyph": "⊃", "class": "Arguments", "modifier_args": 2, "description": "Call two functions on the same values"}, {"name": "gap", "glyph": "⋅", "class": "Arguments", "modifier_args": 1, "description": "Discard the first argument then call a function"}, {"name": "group", "glyph": "⊕", "class": "MappingModifier", "modifier_args": 1, "description": "Group elements of an array into buckets by index"}, {"name": "identity", "glyph": "∘", "class": "Arguments", "args": 1, "description": "Do nothing with one value"}, {"name": "inner product", "glyph": "⨰", "class": "GeometricAlgebra", "args": 2, "description": "Take the inner product of two multivectors"}, {"name": "integral", "glyph": "∫", "class": "Algorithm", "modifier_args": 1, "description": "Calculate an antiderivative of a mathematical expression"}, {"name": "inventory", "glyph": "⍚", "class": "MappingModifier", "modifier_args": 1, "description": "Apply a function to each unboxed row of an array and re-box the results"}, {"name": "multivector", "glyph": "𝕍", "class": "GeometricAlgebra", "args": 1, "description": "Create a multivector"}, {"name": "off", "glyph": "⤚", "class": "Arguments", "modifier_args": 1, "description": "Call a function but keep its first argument after its outputs"}, {"name": "on", "glyph": "⟜", "class": "Arguments", "modifier_args": 1, "description": "Call a function but keep its first argument before its outputs"}, {"name": "outer product", "glyph": "⨱", "class": "GeometricAlgebra", "args": 2, "description": "Take the outer product of two multivectors"}, {"name": "parse", "glyph": "⋕", "class": "Encoding", "args": 1, "description": "Parse a string as a number"}, {"name": "partition", "glyph": "⊜", "class": "MappingModifier", "modifier_args": 1, "description": "Group sequential sections of an array"}, {"name": "pop", "glyph": "◌", "class": "Arguments", "args": 1, "description": "Discard the first argument"}, {"name": "random", "glyph": "⚂", "class": "RNG", "args": 0, "description": "Generate a random number in the range [0, 1)"}, {"name": "reach", "glyph": "∪", "class": "Arguments", "modifier_args": 1, "description": "Call a function skipping the second argument"}, {"name": "rows", "glyph": "≡", "class": "MappingModifier", "modifier_args": 1, "description": "Apply a function to each row of an array or arrays"}, {"name": "self", "glyph": "˙", "class": "Arguments", "modifier_args": 1, "description": "Call a function with the same array as all arguments"}, {"name": "stencil", "glyph": "◫", "class": "MappingModifier", "args": 2, "modifier_args": 1, "description": "Call a function on windows of an array"}, {"name": "table", "glyph": "⊞", "class": "MappingModifier", "modifier_args": 1, "description": "Apply a function to each combination of rows of some arrays"}, {"name": "tuples", "glyph": "⧅", "class": "MappingModifier", "modifier_args": 1, "description": "Get permutations or combinations of an array"}, {"name": "with", "glyph": "⤙", "class": "Arguments", "modifier_args": 1, "description": "Call a function but keep its last argument before its outputs"}];
+const STYLES = [{"name": "Thin", "w": 100, "it": false}, {"name": "ExtraLight", "w": 200, "it": false}, {"name": "Light", "w": 300, "it": false}, {"name": "Regular", "w": 400, "it": false}, {"name": "Text", "w": 450, "it": false}, {"name": "Medium", "w": 500, "it": false}, {"name": "SemiBold", "w": 600, "it": false}, {"name": "Bold", "w": 700, "it": false}, {"name": "ThinItalic", "w": 100, "it": true}, {"name": "ExtraLightItalic", "w": 200, "it": true}, {"name": "LightItalic", "w": 300, "it": true}, {"name": "Italic", "w": 400, "it": true}, {"name": "TextItalic", "w": 450, "it": true}, {"name": "MediumItalic", "w": 500, "it": true}, {"name": "SemiBoldItalic", "w": 600, "it": true}, {"name": "BoldItalic", "w": 700, "it": true}];
+const CODE = "# Mean of an array\nAvg ← ÷⊃⧻/+\nAvg [1 2 3 4 5]\n\n# Split words, count them\n⧻⊜□⊸≠@  \"the quick brown fox\"\n\n# First 10 Fibonacci numbers\n⍥(⊂⟜(/+↙¯2))8 [1 1]\n\n# Primes below 50 (sieve-ish)\n▽⊸(=2/+=0⊞◿.)↘1⇡50\n\n# Multiplication table and transpose\n⍉⊞×.+1⇡5\n\n# Under, dip, gap, identity, pop\n⍜⊢(×10) [1 2 3]\n⊙⋅∘ 1 2 3  ◌ 4\n\n# Fork, both, on, by, with, off\n⊃(/+|/×) [1 2 3 4]   ∩⧻ \"ab\" \"cde\"\n⟜⊂ 1 2   ⊸⊂ 1 2   ⤙⊂ 1 2   ⤚⊂ 1 2\n\n# Fill, repeat, do, try, switch, inventory\n⬚0↙5 [1 2]   ⍢(×2)(<100) 1   ⍣⋕(0) \"x\"   ⍚⇡ [2 3]";
+const CLS = { Stack: 'stack', Planet: 'mod1', Constant: 'const' };
+const glyphClass = {};
+for (const p of PRIMS) {
+  let k = 'mon';
+  if (p.modifier_args === 2) k = 'mod2'; else if (p.modifier_args) k = 'mod1';
+  else if (p.class === 'Stack' || p.class === 'Planet' && !p.modifier_args) k = 'stack';
+  else if (p.args === 0) k = 'noad'; else if (p.args >= 2) k = 'dya';
+  p.k = k; glyphClass[p.glyph] = k;
+}
+const $ = id => document.getElementById(id);
+const root = document.documentElement;
+
+// controls
+for (const s of STYLES) $('style').add(new Option(s.name, s.name, false, s.name === 'Regular'));
+function apply() {
+  const s = STYLES.find(x => x.name === $('style').value);
+  root.style.setProperty('--w', s.w); root.style.setProperty('--st', s.it ? 'italic' : 'normal');
+  root.style.setProperty('--fam', '"' + $('variant').value + '"');
+  root.style.setProperty('--sz', $('size').value + 'px');
+  document.body.style.fontFamily = '"' + $('variant').value + '", monospace';
+  setTimeout(check, 50);
+}
+['style', 'variant', 'size'].forEach(id => $(id).addEventListener('input', apply));
+$('theme').onclick = () => {
+  const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+  const cur = root.dataset.theme || (dark ? 'dark' : 'light');
+  root.dataset.theme = cur === 'dark' ? 'light' : 'dark';
+};
+
+// code sample with syntax colouring
+const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+$('code').innerHTML = CODE.split('\n').map(line => {
+  const i = line.indexOf('#');
+  const body = i >= 0 ? line.slice(0, i) : line, com = i >= 0 ? line.slice(i) : '';
+  return [...body].map(ch => glyphClass[ch] ? `<span class="g-${glyphClass[ch]}">${esc(ch)}</span>` : esc(ch)).join('')
+    + (com ? `<span class="c">${esc(com)}</span>` : '');
+}).join('\n');
+
+// primitive grid
+$('grid').innerHTML = PRIMS.map(p => `<div class="cell" data-g="${esc(p.glyph)}" title="${esc(p.name)} — ${esc(p.description || '')}">
+  <span class="chk"></span><div class="gl g-${p.k}">${esc(p.glyph)}</div><div class="nm">${esc(p.name)}</div>
+  <div class="cp">U+${p.glyph.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')}</div></div>`).join('');
+
+const all = PRIMS.map(p => p.glyph).join('');
+
+// waterfall
+const sample = 'Avg ← ÷⊃⧻/+  ⊜□⊸≠@ ⍥⟜⊂ ⍜⊙⋅∘  abc123';
+$('water').innerHTML = STYLES.map(s => `<div style="font-family:var(--fam);font-weight:${s.w};font-style:${s.it ? 'italic' : 'normal'}"><span class="l">${s.name}</span>${esc(sample)}</div>`).join('');
+
+// Nerd Font icons (powerline, devicons, font awesome, octicons, material design)
+$('icons').textContent = [0xE0A0,0xE0B0,0xE0B2,0xE0B4,0xF09B,0xF17C,0xF179,0xF17A,0xE718,0xE73C,0xE7A8,0xE61E,0xE62B,0xF121,0xF07C,0xF0E7,0xF013,0xF1D3,0xF489,0xF023,0xF015,0xF0C9,0xE795,0xF308,0xF31B,0xF02A2,0xF0320,0xF0169,0xF0626,0xF1366,0xF0219,0xF024B].map(c => String.fromCodePoint(c)).join(' ');
+
+// coverage check: a glyph from this font is exactly 600/1000 em wide (Mono variant)
+function check() {
+  const fam = 'BUiuaMono';
+  const s = STYLES.find(x => x.name === $('style').value);
+  const ctx = document.createElement('canvas').getContext('2d');
+  ctx.font = `${s.it ? 'italic ' : ''}${s.w} 100px "${fam}", serif`;
+  let fails = 0;
+  document.querySelectorAll('.cell').forEach(el => {
+    const w = ctx.measureText(el.dataset.g).width;
+    const ok = Math.abs(w - 60) < 0.5;
+    if (!ok) fails++;
+    el.classList.toggle('fail', !ok);
+    el.querySelector('.chk').textContent = ok ? '✓' : '✗';
+    el.querySelector('.chk').style.color = ok ? 'var(--ok)' : 'var(--bad)';
+  });
+  $('summary').textContent = fails ? `${fails} of ${PRIMS.length} glyphs fall back to another font` + (fails === PRIMS.length ? ' (the font files did not load; if this page is opened as a file, try serving it: python3 -m http.server)' : '') : `✓ all ${PRIMS.length} Uiua glyphs render from BlexMono Uiua (${s.name})`;
+  $('summary').className = 'status ' + (fails ? 'bad' : 'ok');
+}
+Promise.all(STYLES.map(s => document.fonts.load(`${s.it ? 'italic ' : ''}${s.w} 20px "BUiuaMono"`, all))).then(apply);
+apply();
+</script>
+</body>
+</html>
